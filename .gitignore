@@ -1,0 +1,83 @@
+# =============================================================================
+# Git Ignore Rules for Solana Meme Coin AI Agent
+# Author: qalamhiphop
+# =============================================================================
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# === Virtual Environment ===
+venv/
+env/
+ENV/
+.venv
+
+# === Environment Variables ===
+.env
+.env.local
+.env.*.local
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# === Logs ===
+logs/
+*.log
+agent.log
+
+# === Database ===
+*.db
+*.sqlite
+*.sqlite3
+
+# === Test ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# === Temporary Files ===
+*.tmp
+*.temp
+temp/
+tmp/
+
+# === Secrets (CRITICAL) ===
+*.pem
+*.key
+*private*
+*secret*
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Blockchain Specific ===
+*.json.key
+wallet.json
+keypair.json
